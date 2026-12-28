@@ -14,7 +14,7 @@
 - 🔐 Into **cybersecurity, networking and sysadmin**
 - 🌐 Building web apps for real clients in Zambia
 - 🐧 Daily-driving Arch, dotfiles included
-- 🌱 Currently learning: *(what you're studying now)*
+- 🌱 Currently a cybersecurity intern at Liquid Intelligent Technologies
 
 ## 🛠️ Tech I use
 <p>
