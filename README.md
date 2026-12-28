@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Yeta 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1793D1&center=true&vCenter=true&width=500&lines=IT+student+%26+web+developer;Cybersecurity+%2B+networking+nerd;btw+I+use+Arch+%F0%9F%90%A7" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=1793D1&center=true&vCenter=true&width=500&lines=IT+graduate+%26+web+developer;Cybersecurity+%2B+networking+nerd;btw+I+use+Arch+%F0%9F%90%A7" alt="Typing SVG" />
 </p>
 
 <p align="center">
