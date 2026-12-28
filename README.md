@@ -29,10 +29,10 @@
 
 
 ## 📊 GitHub stats
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=Yetaaa222&show_icons=true&theme=tokyonight" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yetaaa222&layout=compact&theme=tokyonight" />
+<img height="150" src="https://github-stats-extended.vercel.app/api?username=Yetaaa222&show_icons=true&theme=tokyonight" />
+<img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yetaaa222&layout=compact&theme=tokyonight" />
 
 ## 📫 Find me
-[🌐 Portfolio](https://yeta-portfolio.vercel.app/) · [💼 LinkedIn](#) · [🐙 GitHub](https://github.com/Yetaaa222)
+[🌐 Portfolio](https://yeta-portfolio.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/mutumwenu-yeta-946b992bb/) 
 
 > "It works on my machine" is not a deployment strategy.
